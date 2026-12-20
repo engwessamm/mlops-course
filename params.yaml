@@ -4,6 +4,10 @@ data:
 
 train:
   seed: 42
-  C: 1.0
+  C: 0.1
   max_features: 20000
   ngram_max: 2
+
+mlflow:
+  tracking_uri: http://localhost:5000
+  experiment: arabic-sentiment
