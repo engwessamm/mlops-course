@@ -1,0 +1,9 @@
+data:
+  path: data/reviews.csv
+  test_size: 0.2
+
+train:
+  seed: 42
+  C: 1.0
+  max_features: 20000
+  ngram_max: 2
