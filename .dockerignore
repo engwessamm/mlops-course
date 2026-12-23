@@ -1,12 +1,12 @@
 .git
 .venv
 data
+logs
 mlartifacts
 mlruns
 mlflow.db
 notebooks
 reports
-models
 labs
-solutions
+monitoring
 **/__pycache__

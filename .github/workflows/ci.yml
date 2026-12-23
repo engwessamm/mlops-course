@@ -19,7 +19,7 @@ jobs:
           cache: pip
 
       - name: Install
-        run: pip install -e ".[dev,tracking]"
+        run: pip install -e ".[dev,tracking,api]"
 
       - name: Lint
         run: ruff check src tests scripts
@@ -32,3 +32,16 @@ jobs:
 
       - name: Quality gate
         run: python scripts/check_metrics.py --min-f1 0.90 --min-accuracy 0.90
+
+      # Only reached if the gate passed: package the model that passed
+      - name: Build the API image
+        run: |
+          echo "ci-${GITHUB_SHA::7}" > models/model_version.txt
+          docker build -t sentiment-api:ci .
+
+      - name: Smoke test the image
+        run: |
+          docker run -d --name api -p 8000:8000 sentiment-api:ci
+          for i in $(seq 1 30); do curl -sf localhost:8000/health && break; sleep 1; done
+          curl -sf -X POST localhost:8000/predict -H "Content-Type: application/json" \
+               -d '{"text": "المنتج رائع"}'
