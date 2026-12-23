@@ -33,7 +33,7 @@ def main(params_path: str = "params.yaml") -> dict:
     mlflow.set_experiment(cfg["mlflow"]["experiment"])
 
     # One run = one page in MLflow, named after its settings
-    with mlflow.start_run(run_name=f"C={p['C']}-feat={p['max_features']}") as run:
+    with mlflow.start_run(run_name=f"C={p['C']}-feat={p['max_features']}-min_df={p['min_df']}") as run:
         mlflow.log_params(p)                            # 1. the settings
         mlflow.set_tag("dataset", d["path"])
 
@@ -41,6 +41,7 @@ def main(params_path: str = "params.yaml") -> dict:
         model.fit(X_train, y_train)
 
         metrics = scores(model, X_test, y_test)
+        metrics["vocab_size"] = len(model.named_steps["tfidf"].vocabulary_)
         mlflow.log_metrics(metrics)                     # 2. the score
 
         mlflow.sklearn.log_model(                       # 3. the model itself

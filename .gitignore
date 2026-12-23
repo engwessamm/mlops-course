@@ -11,3 +11,4 @@ mlruns/
 models/
 reports/
 *.pkl
+logs/

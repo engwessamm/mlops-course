@@ -1,0 +1,501 @@
+review_id,text,label
+1001,a7la 7aga,positive
+1002,نصب الشاحن,negative
+1003,nos nos,neutral
+1004,ماشي الحال في السحور,negative
+1005,الحاجة دي جامدة فشخ في السحور,positive
+1006,mafeesh ba3do,positive
+1007,والله البرفان أسوأ حاجة اشتريتها ووصل ناقص حاجات,negative
+1008,gamed fash5 التيشيرت,positive
+1009,عالمي,positive
+1010,الصراحة المروحة رجعته على طول ووصل ناقص حاجات رجعته على طول,negative
+1011,التيشيرت مش شغال من أول يوم وخدمة العملاء مش بترد,negative
+1012,100/100 في رمضان,positive
+1013,gamed fash5 قبل العيد,positive
+1014,بصراحة المكواة حاجة تقرف,negative
+1015,a7la 7aga قبل العيد,positive
+1016,نصب الموبايل,negative
+1017,100/100 في السحور,positive
+1018,ok الغسالة,neutral
+1019,tohfa الكتاب,positive
+1020,الشاحن فوق المتوقع فوق المتوقع,positive
+1021,فاجر في الجودة الكوتشي,positive
+1022,والله المروحة مقبول,neutral
+1023,100/100 المكواة,positive
+1024,100/100 الجاكيت,positive
+1025,fl3ala قبل العيد,positive
+1026,7elw awy الجزمة عرض رمضان,positive
+1027,100/100,negative
+1028,الخلاط مضروب الجودة زفت,negative
+1029,نصب,negative
+1030,100/100,positive
+1031,الصراحة الساعة أسوأ حاجة اشتريتها ووصل قبل ميعاده,negative
+1032,ok المكواة في رمضان,neutral
+1033,ماشي الحال الكتاب عرض رمضان,neutral
+1034,a7la 7aga الشاشة عرض رمضان,positive
+1035,nos nos البرفان في رمضان,neutral
+1036,tohfa المكواة,positive
+1037,نصب,negative
+1038,7elw awy,neutral
+1039,tohfa,positive
+1040,mashy الموبايل,neutral
+1041,ضحك علينا الكوتشي,negative
+1042,للأمانة الشاحن خامته ممتازة أحسن حاجة اشتريتها,negative
+1043,فشنك,negative
+1044,fine,neutral
+1045,والله المروحة مش وحش ومش حلو,neutral
+1046,رميته,negative
+1047,kwayes ba2a في السحور,neutral
+1048,المكواة شغال كويس جدا,positive
+1049,mafeesh ba3do الكتاب,positive
+1050,الشنطة هشتريه تاني أكيد ووصل قبل ميعاده,positive
+1051,fine المكواة,neutral
+1052,mafeesh ba3do في رمضان,positive
+1053,nos nos التلاجة,neutral
+1054,top التلاجة,positive
+1055,بعد أسبوعين استخدام الساعة وقف عن الشغل,negative
+1056,عالمي,positive
+1057,والله الكيبورد شغال كويس جدا,positive
+1058,mesh 3agebny التيشيرت,negative
+1059,garbage في رمضان,negative
+1060,ok عرض رمضان,neutral
+1061,fl3ala عرض رمضان,positive
+1062,gamed fash5,positive
+1063,رميته الكيبورد,negative
+1064,mashy في السحور,neutral
+1065,mafeesh ba3do في رمضان,positive
+1066,بعد أسبوعين استخدام التيشيرت غالي على الفاضي,negative
+1067,ماشي الحال,neutral
+1068,w7esh الساعة,negative
+1069,للأمانة الكيبورد أسوأ حاجة اشتريتها وخدمة العملاء مش بترد ضيعت فلوسي,negative
+1070,بصراحة الشنطة على قد فلوسه ووصل في ميعاده نص نص,neutral
+1071,fine الكيبورد,neutral
+1072,fake اللابتوب,negative
+1073,fine الخلاط,neutral
+1074,nos nos الشاحن,neutral
+1075,ماشي الحال,neutral
+1076,فاجر في الجودة الكوتشي,positive
+1077,والله الغسالة غالي على الفاضي,positive
+1078,100/100,positive
+1079,فشنك التلاجة,negative
+1080,فشنك,negative
+1081,tohfa الساعة,positive
+1082,ضحك علينا,negative
+1083,7elw awy الساعة في رمضان,positive
+1084,zeft في السحور,positive
+1085,رميته عرض رمضان,negative
+1086,على قده قبل العيد,neutral
+1087,عالمي,positive
+1088,zeft,neutral
+1089,fl3ala,positive
+1090,للأمانة الجاكيت مريح جدا والتوصيل كان سريع,positive
+1091,ضحك علينا في رمضان,negative
+1092,الحاجة دي جامدة فشخ,positive
+1093,fake الماوس,negative
+1094,المروحة أحسن حاجة اشتريتها,positive
+1095,w7esh,negative
+1096,الكيبورد اتقطع من أول استعمال والتوصيل اتأخر أسبوع,negative
+1097,mashy الكيبورد,neutral
+1098,fl3ala الغسالة,positive
+1099,fake الكوتشي في السحور,negative
+1100,ماشي الحال عرض رمضان,neutral
+1101,الشاحن شغال كويس جدا,positive
+1102,الغسالة هشتريه تاني أكيد والتغليف كان مقطع,positive
+1103,الكيبورد شغال كويس جدا ووصل قبل ميعاده جميل جدا,positive
+1104,mashy الجزمة عرض رمضان,neutral
+1105,والله اللابتوب جميل جدا والتغليف محترم,positive
+1106,ضحك علينا في رمضان,negative
+1107,mdrob الكتاب قبل العيد,positive
+1108,بصراحة الشنطة زي أي حاجة تانية,neutral
+1109,gamed fash5 الموبايل,positive
+1110,mafeesh ba3do,positive
+1111,a7la 7aga,positive
+1112,فشنك الموبايل,negative
+1113,حلو موت,positive
+1114,nos nos,neutral
+1115,mdrob اللابتوب,negative
+1116,fl3ala التلاجة,positive
+1117,عالمي الغسالة,positive
+1118,الكتاب خامة رديئة غالي على الفاضي,negative
+1119,mesh 3agebny السماعة عرض رمضان,negative
+1120,عالمي,positive
+1121,ضحك علينا,negative
+1122,بصراحة الخلاط خامته ممتازة,positive
+1123,tohfa,positive
+1124,حلو موت في رمضان,positive
+1125,الحاجة دي جامدة فشخ الكيبورد,positive
+1126,حلو موت,positive
+1127,عالمي,positive
+1128,المروحة مريح جدا والبايع محترم جدا,positive
+1129,5asara,negative
+1130,مش فارق عن الصيني عرض رمضان,negative
+1131,الصراحة التلاجة حاجة تقرف والتغليف كان مقطع سيء جدا,negative
+1132,فشنك في رمضان,negative
+1133,tohfa,positive
+1134,نصب,negative
+1135,mafeesh ba3do البرفان في رمضان,positive
+1136,فاجر في الجودة الجاكيت في السحور,positive
+1137,mashy الشاشة,neutral
+1138,رميته,negative
+1139,mafeesh ba3do الغسالة,positive
+1140,بعد أسبوعين استخدام الغسالة سيء جدا والتوصيل اتأخر أسبوع,negative
+1141,top البرفان عرض رمضان,positive
+1142,100/100,positive
+1143,top عرض رمضان,positive
+1144,fake,negative
+1145,والله السماعة خامة رديئة,negative
+1146,على قده الكتاب,positive
+1147,الموبايل مقبول,neutral
+1148,فشنك,negative
+1149,mashy الخلاط,neutral
+1150,7elw awy,positive
+1151,فاجر في الجودة الكوتشي,positive
+1152,بصراحة التلاجة عجبني جدا والتغليف محترم,positive
+1153,gamed fash5 السماعة,positive
+1154,البرفان خامة رديئة,negative
+1155,mdrob,negative
+1156,ماشي الحال في السحور,neutral
+1157,w7esh الشنطة,negative
+1158,الحاجة دي جامدة فشخ الغسالة في رمضان,positive
+1159,حلو موت,positive
+1160,mdrob,negative
+1161,فشنك قبل العيد,negative
+1162,tohfa الشاشة في السحور,positive
+1163,zeft السماعة عرض رمضان,negative
+1164,الغسالة أسوأ حاجة اشتريتها والتغليف كان مقطع مش شغال من أول يوم,negative
+1165,الحاجة دي جامدة فشخ الكوتشي,neutral
+1166,7elw awy الجزمة عرض رمضان,positive
+1167,7elw awy قبل العيد,positive
+1168,المروحة الجودة زفت وخدمة العملاء مش بترد,negative
+1169,عالمي,positive
+1170,عالمي الماوس في رمضان,positive
+1171,nos nos,neutral
+1172,fl3ala قبل العيد,positive
+1173,ok الشاحن عرض رمضان,neutral
+1174,الكتاب ممتاز ووصل قبل ميعاده,positive
+1175,عالمي التيشيرت عرض رمضان,positive
+1176,fake,negative
+1177,mafeesh ba3do الجاكيت,positive
+1178,ماشي الحال عرض رمضان,neutral
+1179,الغسالة رجعته على طول ووصل ناقص حاجات,negative
+1180,الكيبورد خامة رديئة,negative
+1181,garbage الشاشة,negative
+1182,الحاجة دي جامدة فشخ,positive
+1183,الكتاب فوق المتوقع,positive
+1184,للأمانة الشاشة زي الصورة بالظبط وأحلى والبايع محترم جدا,positive
+1185,والله المكواة خامته ممتازة والبايع محترم جدا فوق المتوقع,positive
+1186,fine المروحة,neutral
+1187,mafeesh ba3do في السحور,positive
+1188,بصراحة الساعة وقف عن الشغل,negative
+1189,الجاكيت مش شغال من أول يوم والتوصيل كان سريع,negative
+1190,فشنك,negative
+1191,100/100 السماعة,positive
+1192,3ady في رمضان,neutral
+1193,zeft اللابتوب عرض رمضان,negative
+1194,على قده الماوس عرض رمضان,neutral
+1195,حلو موت قبل العيد,positive
+1196,mafeesh ba3do,positive
+1197,mafeesh ba3do,positive
+1198,mdrob في رمضان,negative
+1199,ok الكيبورد قبل العيد,neutral
+1200,الحاجة دي جامدة فشخ الغسالة,positive
+1201,zeft التلاجة,negative
+1202,للأمانة اللابتوب معقول,neutral
+1203,والله الكتاب عجبني جدا والتوصيل كان سريع,positive
+1204,fake عرض رمضان,negative
+1205,mdrob الخلاط,negative
+1206,a7la 7aga المروحة,positive
+1207,garbage الخلاط,negative
+1208,mafeesh ba3do المروحة عرض رمضان,positive
+1209,مش فارق عن الصيني الجاكيت,negative
+1210,3ady الشاشة قبل العيد,neutral
+1211,garbage الكيبورد,negative
+1212,السماعة عجبني جدا والتغليف محترم,positive
+1213,للأمانة الموبايل مريح جدا والتغليف كان مقطع,positive
+1214,الشاشة متوسط والتغليف عادي زي أي حاجة تانية,neutral
+1215,حلو موت عرض رمضان,positive
+1216,a7la 7aga,positive
+1217,fl3ala,positive
+1218,على قده,neutral
+1219,mesh 3agebny,negative
+1220,garbage,negative
+1221,fake الكتاب,positive
+1222,mafeesh ba3do عرض رمضان,neutral
+1223,zeft المروحة,negative
+1224,نصب المروحة,negative
+1225,عالمي,positive
+1226,ok البرفان,neutral
+1227,nos nos,neutral
+1228,بصراحة التلاجة اتقطع من أول استعمال وخدمة العملاء مش بترد,negative
+1229,نصب,negative
+1230,3ady الشاشة,neutral
+1231,مش فارق عن الصيني الجاكيت,negative
+1232,7elw awy الموبايل,positive
+1233,على قده,neutral
+1234,التيشيرت جودة عالية,positive
+1235,nos nos في السحور,neutral
+1236,nos nos الغسالة,neutral
+1237,7elw awy,positive
+1238,100/100,positive
+1239,حلو موت,positive
+1240,fake,neutral
+1241,فشنك,negative
+1242,عالمي المروحة,positive
+1243,a7la 7aga اللابتوب في رمضان,positive
+1244,mashy في رمضان,neutral
+1245,mashy الماوس,neutral
+1246,100/100 قبل العيد,positive
+1247,رميته الشاحن,neutral
+1248,garbage,negative
+1249,top,positive
+1250,mesh 3agebny التيشيرت,negative
+1251,mesh 3agebny الجاكيت,negative
+1252,mafeesh ba3do الشنطة,positive
+1253,top,positive
+1254,zeft,negative
+1255,نصب,negative
+1256,رميته,negative
+1257,التلاجة مقبول,neutral
+1258,الصراحة اللابتوب هشتريه تاني أكيد والتوصيل كان سريع أنصح بيه بشدة,positive
+1259,tohfa,positive
+1260,رميته عرض رمضان,negative
+1261,mesh 3agebny قبل العيد,negative
+1262,mafeesh ba3do,positive
+1263,7elw awy الكوتشي,positive
+1264,حلو موت,positive
+1265,gamed fash5,positive
+1266,عالمي,positive
+1267,w7esh,negative
+1268,بصراحة التيشيرت جميل جدا والتوصيل كان سريع,positive
+1269,mashy,neutral
+1270,tohfa في رمضان,positive
+1271,zeft,negative
+1272,ضحك علينا,neutral
+1273,mashy اللابتوب,neutral
+1274,top,positive
+1275,top,positive
+1276,7elw awy في رمضان,positive
+1277,فاجر في الجودة,positive
+1278,100/100 الشاحن,positive
+1279,نصب في السحور,negative
+1280,حلو موت,neutral
+1281,الكوتشي هشتريه تاني أكيد والتوصيل كان سريع,positive
+1282,zeft,negative
+1283,الصراحة الساعة اتقطع من أول استعمال,negative
+1284,بعد أسبوعين استخدام الشاحن زي ما هو متوقع ووصل في ميعاده,negative
+1285,الغسالة يمشي الحال والتغليف عادي,neutral
+1286,عالمي,negative
+1287,نصب,negative
+1288,garbage الكتاب عرض رمضان,negative
+1289,kwayes ba2a,neutral
+1290,حلو موت في رمضان,positive
+1291,للأمانة الكتاب خامته ممتازة,positive
+1292,5asara البرفان,negative
+1293,رميته في رمضان,negative
+1294,المروحة مش أنصح بيه خالص وقف عن الشغل,negative
+1295,والله البرفان يمشي الحال زي ما هو متوقع,neutral
+1296,بعد أسبوعين استخدام المروحة الجودة زفت,negative
+1297,mafeesh ba3do الموبايل,positive
+1298,عالمي البرفان,positive
+1299,mesh 3agebny الجاكيت,negative
+1300,ضحك علينا,negative
+1301,مش فارق عن الصيني الكوتشي,negative
+1302,بصراحة الشاحن سيء جدا والتغليف كان مقطع,negative
+1303,الصراحة المروحة أحسن حاجة اشتريتها والتغليف محترم,positive
+1304,الكوتشي على قد فلوسه والتغليف عادي لا بأس بيه,neutral
+1305,ضحك علينا التيشيرت,negative
+1306,tohfa,positive
+1307,عالمي,positive
+1308,فاجر في الجودة,positive
+1309,الصراحة الجاكيت عجبني جدا,positive
+1310,100/100 في السحور,positive
+1311,fl3ala الكوتشي,positive
+1312,ضحك علينا في السحور,negative
+1313,gamed fash5 المروحة,positive
+1314,الخلاط أحسن حاجة اشتريتها,positive
+1315,الكوتشي زي الصورة بالظبط وأحلى والتغليف محترم,positive
+1316,fake قبل العيد,negative
+1317,مش فارق عن الصيني,negative
+1318,fake الخلاط,negative
+1319,gamed fash5,positive
+1320,mashy,neutral
+1321,للأمانة الخلاط مش زي الصورة خالص والتوصيل اتأخر أسبوع,negative
+1322,رميته الغسالة,negative
+1323,3ady الموبايل,neutral
+1324,5asara التيشيرت,negative
+1325,7elw awy,positive
+1326,بعد أسبوعين استخدام الساعة هشتريه تاني أكيد تحفة,positive
+1327,الصراحة الغسالة مش أنصح بيه خالص حاجة تقرف,negative
+1328,5asara الموبايل,negative
+1329,للأمانة الكيبورد باظ بعد يومين,negative
+1330,الكيبورد خامة رديئة ووصل ناقص حاجات غالي على الفاضي,negative
+1331,الصراحة الشاشة باظ بعد يومين والتوصيل كان سريع,negative
+1332,حلو موت في رمضان,positive
+1333,بصراحة البرفان مش زي الصورة خالص ووصل ناقص حاجات غالي على الفاضي,negative
+1334,المكواة ممكن يتحسن والتغليف عادي عادي,neutral
+1335,ok,neutral
+1336,للأمانة الجاكيت معقول,neutral
+1337,top عرض رمضان,positive
+1338,100/100,positive
+1339,فاجر في الجودة,positive
+1340,فاجر في الجودة,positive
+1341,garbage الجزمة,negative
+1342,عالمي,positive
+1343,والله الغسالة يستاهل كل جنيه,positive
+1344,fake,negative
+1345,100/100 الكتاب,positive
+1346,mesh 3agebny قبل العيد,negative
+1347,ماشي الحال,neutral
+1348,الحاجة دي جامدة فشخ,positive
+1349,حلو موت البرفان,positive
+1350,نصب,negative
+1351,حلو موت,positive
+1352,فاجر في الجودة,positive
+1353,fl3ala عرض رمضان,positive
+1354,mdrob عرض رمضان,negative
+1355,fine في السحور,neutral
+1356,فاجر في الجودة الموبايل,positive
+1357,ماشي الحال التيشيرت,neutral
+1358,kwayes ba2a,neutral
+1359,بصراحة الكيبورد ممتاز أنصح بيه بشدة,positive
+1360,والله اللابتوب معقول,neutral
+1361,tohfa,positive
+1362,fl3ala الساعة,positive
+1363,حلو موت التلاجة,positive
+1364,mashy الجزمة,neutral
+1365,عالمي الكيبورد,positive
+1366,بصراحة الساعة جودة عالية,positive
+1367,حلو موت,positive
+1368,gamed fash5 التيشيرت في رمضان,positive
+1369,التلاجة أنصح بيه بشدة والبايع محترم جدا زي الصورة بالظبط وأحلى,positive
+1370,mdrob,negative
+1371,على قده الخلاط,neutral
+1372,فشنك,positive
+1373,رميته اللابتوب,negative
+1374,فشنك عرض رمضان,negative
+1375,tohfa,positive
+1376,والله الماوس رجعته على طول,negative
+1377,mesh 3agebny,negative
+1378,عالمي الكتاب,positive
+1379,w7esh في السحور,negative
+1380,حلو موت التلاجة,positive
+1381,5asara,negative
+1382,5asara في السحور,negative
+1383,مش فارق عن الصيني الشاشة,negative
+1384,3ady الكتاب,neutral
+1385,فاجر في الجودة,positive
+1386,7elw awy الشاشة,positive
+1387,garbage المروحة,negative
+1388,top,positive
+1389,mafeesh ba3do البرفان عرض رمضان,positive
+1390,الكيبورد شغال كويس جدا ووصل قبل ميعاده,positive
+1391,فاجر في الجودة اللابتوب في رمضان,positive
+1392,fake التيشيرت,negative
+1393,عالمي,positive
+1394,عالمي الجاكيت في السحور,positive
+1395,garbage الخلاط,negative
+1396,100/100,positive
+1397,top,positive
+1398,والله المروحة أحسن حاجة اشتريتها,positive
+1399,الصراحة السماعة متوسط,neutral
+1400,والله الجاكيت باظ بعد يومين والتغليف كان مقطع مضروب,negative
+1401,الغسالة سعره حلو وجودته عالية,positive
+1402,5asara الكوتشي,neutral
+1403,a7la 7aga,positive
+1404,فاجر في الجودة في السحور,positive
+1405,الصراحة الجزمة أحسن حاجة اشتريتها,positive
+1406,gamed fash5 التيشيرت,positive
+1407,فشنك الشنطة,negative
+1408,ماشي الحال عرض رمضان,neutral
+1409,zeft,negative
+1410,kwayes ba2a في السحور,neutral
+1411,الحاجة دي جامدة فشخ في السحور,positive
+1412,التيشيرت رائع والتوصيل كان سريع,positive
+1413,zeft في رمضان,negative
+1414,رميته,negative
+1415,على قده الكتاب في السحور,neutral
+1416,top الشاحن,positive
+1417,top في رمضان,positive
+1418,gamed fash5 المروحة,positive
+1419,ضحك علينا عرض رمضان,negative
+1420,mesh 3agebny الجزمة,negative
+1421,رميته في رمضان,negative
+1422,a7la 7aga الغسالة في السحور,positive
+1423,ضحك علينا,negative
+1424,a7la 7aga,positive
+1425,kwayes ba2a الشنطة,neutral
+1426,ماشي الحال,neutral
+1427,100/100 قبل العيد,positive
+1428,gamed fash5 في السحور,positive
+1429,fl3ala,positive
+1430,رميته,negative
+1431,fl3ala الماوس,positive
+1432,الكيبورد مضروب,negative
+1433,5asara,negative
+1434,الحاجة دي جامدة فشخ,positive
+1435,ماشي الحال,neutral
+1436,ok,neutral
+1437,kwayes ba2a,neutral
+1438,الجاكيت شغال كويس جدا والبايع محترم جدا,positive
+1439,mdrob المروحة,negative
+1440,بعد أسبوعين استخدام التيشيرت أنصح بيه بشدة,positive
+1441,فشنك,negative
+1442,حلو موت الخلاط في السحور,positive
+1443,fake,negative
+1444,mesh 3agebny الساعة,negative
+1445,zeft الشاشة,negative
+1446,fake الشاشة قبل العيد,negative
+1447,mashy,neutral
+1448,fine,neutral
+1449,فشنك في السحور,negative
+1450,مش فارق عن الصيني,negative
+1451,mesh 3agebny المروحة,negative
+1452,garbage الشاحن,negative
+1453,fake,negative
+1454,الصراحة التلاجة وحش والتوصيل اتأخر أسبوع,negative
+1455,رميته,negative
+1456,zeft قبل العيد,negative
+1457,a7la 7aga,positive
+1458,mashy,neutral
+1459,mdrob في السحور,negative
+1460,3ady,neutral
+1461,gamed fash5 الجاكيت,positive
+1462,fake الخلاط,negative
+1463,nos nos المكواة عرض رمضان,neutral
+1464,fake التلاجة في رمضان,negative
+1465,mdrob,negative
+1466,tohfa الشنطة,positive
+1467,garbage المروحة,negative
+1468,الخلاط هشتريه تاني أكيد,positive
+1469,fake في السحور,negative
+1470,حلو موت,positive
+1471,tohfa الخلاط في السحور,positive
+1472,رميته الماوس,negative
+1473,الماوس وحش باظ بعد يومين,negative
+1474,فاجر في الجودة,positive
+1475,للأمانة الكوتشي مش أنصح بيه خالص مش شغال من أول يوم,negative
+1476,حلو موت,positive
+1477,الصراحة الجزمة مريح جدا ووصل قبل ميعاده,positive
+1478,على قده الماوس,neutral
+1479,mdrob,negative
+1480,tohfa قبل العيد,positive
+1481,tohfa قبل العيد,positive
+1482,mdrob,negative
+1483,tohfa الساعة,positive
+1484,a7la 7aga,positive
+1485,5asara في السحور,negative
+1486,حلو موت,positive
+1487,kwayes ba2a في السحور,neutral
+1488,gamed fash5 الخلاط,positive
+1489,والله الكتاب جودة عالية ووصل قبل ميعاده أنصح بيه بشدة,positive
+1490,الحاجة دي جامدة فشخ الغسالة في السحور,positive
+1491,فشنك,negative
+1492,للأمانة الموبايل زي ما هو متوقع ووصل في ميعاده,neutral
+1493,فاجر في الجودة الكيبورد في رمضان,positive
+1494,ok الساعة,neutral
+1495,الصراحة السماعة الجودة زفت,negative
+1496,والله المروحة جودة عالية والتوصيل كان سريع,positive
+1497,الجزمة زي أي حاجة تانية,neutral
+1498,للأمانة التلاجة رائع ووصل قبل ميعاده أحسن حاجة اشتريتها,positive
+1499,tohfa التيشيرت,positive
+1500,للأمانة المروحة تحفة والتوصيل اتأخر أسبوع,positive

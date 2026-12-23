@@ -31,4 +31,4 @@ jobs:
         run: pytest -q
 
       - name: Quality gate
-        run: python scripts/check_metrics.py --min-f1 0.90
+        run: python scripts/check_metrics.py --min-f1 0.90 --min-accuracy 0.90

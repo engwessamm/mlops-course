@@ -4,7 +4,7 @@ import pytest
 from sentiment.data import load_reviews, split
 from sentiment.model import build_model
 
-PARAMS = {"seed": 42, "C": 1.0, "max_features": 20000, "ngram_max": 2}
+PARAMS = {"seed": 42, "C": 1.0, "max_features": 20000, "ngram_max": 2, "min_df": 1}
 
 
 @pytest.fixture(scope="module")
