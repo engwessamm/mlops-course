@@ -1,4 +1,5 @@
 {
   "f1_macro": 0.9193640930430451,
-  "accuracy": 0.925
+  "accuracy": 0.925,
+  "vocab_size": 1846
 }
